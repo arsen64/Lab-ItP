@@ -1,0 +1,2 @@
+Hello from the input file!
+The second line.
